@@ -1,6 +1,8 @@
 # Introduction
 
-Implementation of `Hangfire.Logging.ILogProvider` which enables forwarding of Hangfire logs to Splunk
+Implementation of `Hangfire.Logging.ILogProvider` which enables forwarding of Hangfire logs to Splunk.
+
+This is a more a POC than a logger that one should use in production because I didn't implement any sort of batch sending of messages (like sink) and if you are sending large quantities of messages that will equal to large quantities of http post request, but if you need something that has no external dependencies and you for example need to send only error messages this might come in handy.
 
 # Requirements
 
