@@ -11,5 +11,5 @@ This is a more a POC than a logger that one should use in production because I d
 
 # TODOs
 
-* Remove disposing of HttpClient it is a singelton, so I will leave ti to GC because disposing it is much troublesom
 * Load tests 
+* .NET Core version
