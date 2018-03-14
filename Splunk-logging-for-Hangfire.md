@@ -8,8 +8,3 @@ This is a more a POC than a logger that one should use in production because I d
 
 1. Splunk up and running
 2. Splunk - Http Event Collector enabled and configured
-
-# TODOs
-
-* Load tests 
-* .NET Core version
